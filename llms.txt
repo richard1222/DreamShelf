@@ -1,0 +1,18 @@
+# DreamShelf
+
+> Download PS3 themes on console with a Dreamcast-inspired interface; multiple catalogs, paging, cached browsing. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [Makefile](Makefile): repository path
+- [docs](docs): repository path
+- [src](src): repository path
+- [tests](tests): repository path
+- [tools](tools): repository path
+- [THIRD_PARTY.md](THIRD_PARTY.md): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/DreamShelf): source, issues and releases
