@@ -57,3 +57,8 @@ Host tests are in `tests/`. The catalog test accepts saved HTML fixtures as comm
 DreamShelf-owned code is **GPL-2.0-or-later**; see [LICENSE](LICENSE). Controller, font rendering and watchdog code derive from [Atari4PS3](https://github.com/richard1222/Atari4PS3). Font data retains its MIT/public-domain notices. See [third-party notices](THIRD_PARTY.md).
 
 DreamShelf is independent homebrew and is not affiliated with Sega, Sony or the catalog sites.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
